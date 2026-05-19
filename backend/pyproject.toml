@@ -119,7 +119,7 @@ vector = [
 # `~/.openestimate/config.json`, not in SDK clients.
 semantic = [
     "qdrant-client>=1.12.0",
-    "sentence-transformers>=3.3.0",
+    "sentence-transformers>=5.5.0",
 ]
 # Backwards-compat alias. Deprecated since v1.3.14 — prefer `[semantic]`.
 # Kept so existing `pip install openconstructionerp[ai]` commands still work.
